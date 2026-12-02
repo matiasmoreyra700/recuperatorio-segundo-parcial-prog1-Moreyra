@@ -1,0 +1,20 @@
+{
+    "p001": {
+        "nombre": "Auto",
+        "categoria": "vehiculo",
+        "precio": 100000.0,
+        "stock": 5,
+        "stock_minimo": 10,
+        "nombre_proveedor": "audi",
+        "estado": "Stock Minimo"
+    },
+    "Moto": {
+        "nombre": "Moto",
+        "categoria": "Vehiculo",
+        "precio": 5000.0,
+        "stock": 3,
+        "stock_minimo": 1,
+        "nombre_proveedor": "honda",
+        "estado": "Stock Normal"
+    }
+}
